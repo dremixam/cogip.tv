@@ -1,18 +1,11 @@
 {
-  "updated_at": "2026-11-29T20:00:56Z",
+  "updated_at": "2026-11-29T20:05:32Z",
   "live": [
-    "dremixam",
     "jimauve",
+    "dremixam",
     "raoul_f0"
   ],
   "streams": {
-    "dremixam": {
-      "title": "🌴 GTA6 on reste à Vice City chapitre 3, trop de trucs à faire. mode SLOW RUN. TW: femme/wokisme - !prime !kofi !clip !ecola",
-      "viewer_count": 25,
-      "game_name": "Grand Theft Auto VI",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
-      "started_at": "2026-11-29T16:49:56Z"
-    },
     "jimauve": {
       "title": "LE COPAINE GARAGE SHOW AVEC @loup_mp4 et @Raoul_f0 | !kofi !rs.",
       "viewer_count": 25,
@@ -20,9 +13,16 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimauve-640x360.jpg",
       "started_at": "2026-11-29T09:24:24Z"
     },
+    "dremixam": {
+      "title": "🌴 GTA6 on reste à Vice City chapitre 3, trop de trucs à faire. mode SLOW RUN. TW: femme/wokisme - !prime !kofi !clip !ecola",
+      "viewer_count": 24,
+      "game_name": "Grand Theft Auto VI",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
+      "started_at": "2026-11-29T16:49:56Z"
+    },
     "raoul_f0": {
       "title": "Y'a pas de nom - COPAINE GARAGE SHOW",
-      "viewer_count": 3,
+      "viewer_count": 2,
       "game_name": "Chained Together",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raoul_f0-640x360.jpg",
       "started_at": "2026-11-29T11:28:12Z"
