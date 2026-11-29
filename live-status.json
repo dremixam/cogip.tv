@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-11-29T12:05:23Z",
+  "updated_at": "2026-11-29T12:10:30Z",
   "live": [
     "jimauve",
-    "gegtropcool",
     "kaililou",
+    "gegtropcool",
     "raoul_f0"
   ],
   "streams": {
     "jimauve": {
       "title": "LE COPAINE GARAGE SHOW AVEC @loup_mp4 et @Raoul_f0 | !kofi !rs.",
-      "viewer_count": 34,
+      "viewer_count": 36,
       "game_name": "Just Chatting",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimauve-640x360.jpg",
       "started_at": "2026-11-29T09:24:24Z"
     },
-    "gegtropcool": {
-      "title": "⚔️🧙Elden ring du matin on a tous prit notre café du matin normalement ft. @dahkrab et @maanette",
-      "viewer_count": 3,
-      "game_name": "ELDEN RING",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
-      "started_at": "2026-11-29T09:53:43Z"
-    },
     "kaililou": {
       "title": "[DROP✅, Enshrouded, Jour 13] Nouvelle zonnnnne",
-      "viewer_count": 3,
+      "viewer_count": 9,
       "game_name": "Enshrouded",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
       "started_at": "2026-11-29T12:00:22Z"
+    },
+    "gegtropcool": {
+      "title": "⚔️🧙Elden ring du matin on a tous prit notre café du matin normalement ft. @dahkrab et @maanette",
+      "viewer_count": 4,
+      "game_name": "ELDEN RING",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
+      "started_at": "2026-11-29T09:53:43Z"
     },
     "raoul_f0": {
       "title": "Y'a pas de nom - COPAINE GARAGE SHOW",
