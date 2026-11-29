@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:50:28Z",
+  "updated_at": "2026-11-29T17:55:21Z",
   "live": [
     "jimauve",
     "dremixam",
@@ -8,7 +8,7 @@
   "streams": {
     "jimauve": {
       "title": "LE COPAINE GARAGE SHOW AVEC @loup_mp4 et @Raoul_f0 | !kofi !rs.",
-      "viewer_count": 28,
+      "viewer_count": 29,
       "game_name": "Minecraft",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimauve-640x360.jpg",
       "started_at": "2026-11-29T09:24:24Z"
@@ -22,7 +22,7 @@
     },
     "raoul_f0": {
       "title": "Y'a pas de nom - COPAINE GARAGE SHOW",
-      "viewer_count": 4,
+      "viewer_count": 1,
       "game_name": "Minecraft",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raoul_f0-640x360.jpg",
       "started_at": "2026-11-29T11:28:12Z"
