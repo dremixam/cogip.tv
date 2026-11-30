@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-11-30T17:15:36Z",
+  "updated_at": "2026-11-30T17:20:31Z",
   "live": [
-    "zakium",
     "dremixam",
+    "zakium",
     "fairuven"
   ],
   "streams": {
+    "dremixam": {
+      "title": "🌴 GTA6 on campe à Vice City chapitre 3, 69 heures de jeu. Mode SLOW RUN. TW: femme/wokisme - !prime !kofi !clip !ecola",
+      "viewer_count": 23,
+      "game_name": "Grand Theft Auto VI",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
+      "started_at": "2026-11-30T16:49:57Z"
+    },
     "zakium": {
       "title": "[GTA VI] Guichet de Transactions Approximatives, Vigilance Inexistante [Probably stolen en vrai :p] ☓(!discord !rs !démo)",
-      "viewer_count": 22,
+      "viewer_count": 20,
       "game_name": "Probably Stolen",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
       "started_at": "2026-11-30T13:01:38Z"
     },
-    "dremixam": {
-      "title": "🌴 GTA6 on campe à Vice City chapitre 3, 69 heures de jeu. Mode SLOW RUN. TW: femme/wokisme - !prime !kofi !clip !ecola",
-      "viewer_count": 20,
-      "game_name": "Just Chatting",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
-      "started_at": "2026-11-30T16:49:57Z"
-    },
     "fairuven": {
       "title": "Parler de Légal c'est donner des armes aux bourgeois  !sr ////   !gaza",
-      "viewer_count": 3,
+      "viewer_count": 4,
       "game_name": "Just Chatting",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fairuven-640x360.jpg",
       "started_at": "2026-11-30T16:38:39Z"
