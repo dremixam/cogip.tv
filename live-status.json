@@ -1,8 +1,7 @@
 {
-  "updated_at": "2026-11-30T19:25:29Z",
+  "updated_at": "2026-11-30T19:30:47Z",
   "live": [
-    "dremixam",
-    "fairuven"
+    "dremixam"
   ],
   "streams": {
     "dremixam": {
@@ -11,13 +10,6 @@
       "game_name": "Grand Theft Auto VI",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
       "started_at": "2026-11-30T16:49:57Z"
-    },
-    "fairuven": {
-      "title": "Parler de Légal c'est donner des armes aux bourgeois  !sr ////   !gaza",
-      "viewer_count": 12,
-      "game_name": "Just Chatting",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fairuven-640x360.jpg",
-      "started_at": "2026-11-30T16:38:39Z"
     }
   }
 }
