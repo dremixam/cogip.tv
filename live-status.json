@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-12-01T14:25:27Z",
+  "updated_at": "2026-12-01T14:30:50Z",
   "live": [
     "kaililou",
-    "meonstera",
-    "gegtropcool"
+    "gegtropcool",
+    "meonstera"
   ],
   "streams": {
     "kaililou": {
       "title": "[Jour 3, NO SPOIL PLS] BG3 après tout le monde, apparemment on peut choisir les vêtements 👀",
-      "viewer_count": 22,
+      "viewer_count": 24,
       "game_name": "Baldur's Gate 3",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
       "started_at": "2026-12-01T12:00:21Z"
     },
-    "meonstera": {
-      "title": "【 Douxcembre J-1 】ambiance thé et pilou pilou tout doux • !douxcembre !discord !rs",
-      "viewer_count": 9,
-      "game_name": "Just Chatting",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_meonstera-640x360.jpg",
-      "started_at": "2026-12-01T13:59:58Z"
-    },
     "gegtropcool": {
       "title": "🧬🔻Control résonant fin ? Rien de spécial aujourd'hui journée simple avec un stream simple, homme simple avec un café simple",
-      "viewer_count": 8,
+      "viewer_count": 9,
       "game_name": "CONTROL Resonant",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
       "started_at": "2026-12-01T12:55:09Z"
+    },
+    "meonstera": {
+      "title": "【 Douxcembre J-1 】ambiance thé et pilou pilou tout doux • !douxcembre !discord !rs",
+      "viewer_count": 1,
+      "game_name": "Just Chatting",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_meonstera-640x360.jpg",
+      "started_at": "2026-12-01T14:28:40Z"
     }
   }
 }
