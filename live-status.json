@@ -1,9 +1,8 @@
 {
-  "updated_at": "2026-12-01T16:55:22Z",
+  "updated_at": "2026-12-01T17:01:03Z",
   "live": [
     "kaililou",
     "meonstera",
-    "gegtropcool",
     "dremixam"
   ],
   "streams": {
@@ -21,16 +20,9 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_meonstera-640x360.jpg",
       "started_at": "2026-12-01T14:28:40Z"
     },
-    "gegtropcool": {
-      "title": "🧬🔻Control résonant fin ? Rien de spécial aujourd'hui journée simple avec un stream simple, homme simple avec un café simple",
-      "viewer_count": 9,
-      "game_name": "CONTROL Resonant",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
-      "started_at": "2026-12-01T12:55:09Z"
-    },
     "dremixam": {
       "title": "🌴 GTA6 toujours chapitre 3, on prend notre temps. Toujours mode SLOW RUN. TW: femme/wokisme - !prime !kofi !clip !ecola",
-      "viewer_count": 4,
+      "viewer_count": 8,
       "game_name": "Grand Theft Auto VI",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
       "started_at": "2026-12-01T16:49:57Z"
