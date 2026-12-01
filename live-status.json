@@ -1,15 +1,23 @@
 {
-  "updated_at": "2026-12-01T12:50:34Z",
+  "updated_at": "2026-12-01T12:55:27Z",
   "live": [
-    "kaililou"
+    "kaililou",
+    "gegtropcool"
   ],
   "streams": {
     "kaililou": {
       "title": "[Jour 3, NO SPOIL PLS] BG3 après tout le monde, apparemment on peut choisir les vêtements 👀",
-      "viewer_count": 15,
+      "viewer_count": 14,
       "game_name": "Baldur's Gate 3",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
       "started_at": "2026-12-01T12:00:21Z"
+    },
+    "gegtropcool": {
+      "title": "🧬🔻Control résonant fin ? Rien de spécial aujourd'hui journée simple avec un stream simple, homme simple avec un café simple",
+      "viewer_count": 0,
+      "game_name": "Just Chatting",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
+      "started_at": "2026-12-01T12:55:09Z"
     }
   }
 }
