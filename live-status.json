@@ -1,5 +1,15 @@
 {
-  "updated_at": "2026-12-02T11:55:27Z",
-  "live": [],
-  "streams": {}
+  "updated_at": "2026-12-02T12:00:58Z",
+  "live": [
+    "kaililou"
+  ],
+  "streams": {
+    "kaililou": {
+      "title": "[Jour 4, NO SPOIL PLS] Promenons nous dans le marais !",
+      "viewer_count": 0,
+      "game_name": "Baldur's Gate 3",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
+      "started_at": "2026-12-02T12:00:21Z"
+    }
+  }
 }
