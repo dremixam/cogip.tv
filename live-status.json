@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-12-02T13:05:25Z",
+  "updated_at": "2026-12-02T13:10:33Z",
   "live": [
+    "jimauve",
     "kaililou",
-    "jimauve"
+    "zakium"
   ],
   "streams": {
+    "jimauve": {
+      "title": "Je suis la et toi tu es là ?  | !kofi !rs.",
+      "viewer_count": 20,
+      "game_name": "Just Chatting",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimauve-640x360.jpg",
+      "started_at": "2026-12-02T12:51:19Z"
+    },
     "kaililou": {
       "title": "[Jour 4, NO SPOIL PLS] Promenons nous dans le marais !",
       "viewer_count": 16,
@@ -12,12 +20,12 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
       "started_at": "2026-12-02T12:00:21Z"
     },
-    "jimauve": {
-      "title": "Je suis la et toi tu es là ?  | !kofi !rs.",
-      "viewer_count": 14,
+    "zakium": {
+      "title": "[GTA VI] Gros Tri, dans l'Arrière-boutique, de Vieilleries Illégales [Probably stolen en vrai :p] ☓(!discord !rs !démo)",
+      "viewer_count": 1,
       "game_name": "Just Chatting",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimauve-640x360.jpg",
-      "started_at": "2026-12-02T12:51:19Z"
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
+      "started_at": "2026-12-02T13:06:28Z"
     }
   }
 }
