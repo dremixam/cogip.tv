@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:35:25Z",
+  "updated_at": "2026-12-02T14:40:33Z",
   "live": [
     "kaililou",
     "jimauve",
@@ -9,15 +9,15 @@
   "streams": {
     "kaililou": {
       "title": "[Jour 4, NO SPOIL PLS] Promenons nous dans le marais !",
-      "viewer_count": 17,
+      "viewer_count": 18,
       "game_name": "Baldur's Gate 3",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
       "started_at": "2026-12-02T12:00:21Z"
     },
     "jimauve": {
       "title": "J'apprends La 3D style PS1 | !kofi !rs.",
-      "viewer_count": 16,
-      "game_name": "Just Chatting",
+      "viewer_count": 14,
+      "game_name": "Art",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimauve-640x360.jpg",
       "started_at": "2026-12-02T12:51:19Z"
     },
@@ -30,8 +30,8 @@
     },
     "meonstera": {
       "title": "【 Douxcembre J-2 】avez vous votre plaid ?  • !douxcembre !discord !rs",
-      "viewer_count": 6,
-      "game_name": "Just Chatting",
+      "viewer_count": 7,
+      "game_name": "Moomintroll: Winter's Warmth",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_meonstera-640x360.jpg",
       "started_at": "2026-12-02T14:00:01Z"
     }
