@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-02T14:30:53Z",
+  "updated_at": "2026-12-02T14:35:25Z",
   "live": [
-    "jimauve",
     "kaililou",
+    "jimauve",
     "zakium",
     "meonstera"
   ],
   "streams": {
-    "jimauve": {
-      "title": "J'apprends La 3D style PS1 | !kofi !rs.",
-      "viewer_count": 20,
-      "game_name": "Just Chatting",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimauve-640x360.jpg",
-      "started_at": "2026-12-02T12:51:19Z"
-    },
     "kaililou": {
       "title": "[Jour 4, NO SPOIL PLS] Promenons nous dans le marais !",
-      "viewer_count": 18,
+      "viewer_count": 17,
       "game_name": "Baldur's Gate 3",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
       "started_at": "2026-12-02T12:00:21Z"
+    },
+    "jimauve": {
+      "title": "J'apprends La 3D style PS1 | !kofi !rs.",
+      "viewer_count": 16,
+      "game_name": "Just Chatting",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimauve-640x360.jpg",
+      "started_at": "2026-12-02T12:51:19Z"
     },
     "zakium": {
       "title": "[GTA VI] Gros Tri, dans l'Arrière-boutique, de Vieilleries Illégales [Probably stolen en vrai :p] ☓(!discord !rs !démo)",
