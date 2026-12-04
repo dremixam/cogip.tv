@@ -1,15 +1,23 @@
 {
-  "updated_at": "2026-12-04T16:45:35Z",
+  "updated_at": "2026-12-04T16:50:36Z",
   "live": [
-    "fairuven"
+    "fairuven",
+    "dremixam"
   ],
   "streams": {
     "fairuven": {
       "title": "Debut de l Arc CHOUFFIN  !sr ////   !gaza",
-      "viewer_count": 4,
+      "viewer_count": 7,
       "game_name": "Just Chatting",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fairuven-640x360.jpg",
       "started_at": "2026-12-04T15:40:24Z"
+    },
+    "dremixam": {
+      "title": "🌴 GTA6 toujours chapitre 3, on fait les quêtes secondaires tranquille. mode SLOW RUN. TW: femme/wokisme",
+      "viewer_count": 0,
+      "game_name": "Grand Theft Auto VI",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
+      "started_at": "2026-12-04T16:49:57Z"
     }
   }
 }
