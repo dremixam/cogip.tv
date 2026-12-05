@@ -1,15 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:25:22Z",
-  "live": [
-    "gegtropcool"
-  ],
-  "streams": {
-    "gegtropcool": {
-      "title": "🦇⚰️Castlevania Belmont's Curse - Joyeux Noel j'imagine / TW : Control resonant fini",
-      "viewer_count": 14,
-      "game_name": "Castlevania: Belmont's Curse",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
-      "started_at": "2026-12-05T10:28:15Z"
-    }
-  }
+  "updated_at": "2026-12-05T12:30:45Z",
+  "live": [],
+  "streams": {}
 }
