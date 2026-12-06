@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-12-06T12:10:34Z",
+  "updated_at": "2026-12-06T12:15:32Z",
   "live": [
-    "zakium",
+    "kaililou",
     "gegtropcool",
-    "kaililou"
+    "zakium"
   ],
   "streams": {
-    "zakium": {
-      "title": "[enshroud] j'essaie de passer l'entretient d'embauche de @Kaililou pour rejoindre l'aventure 😬 avec @smoltom & @cortacouette (!discord !rs)",
-      "viewer_count": 5,
-      "game_name": "Just Chatting",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
-      "started_at": "2026-12-06T11:59:55Z"
+    "kaililou": {
+      "title": "[Enshrouded, Jour 15] Les plateaux nomades avec lez zaffreux @cortacouette, @smoltom et @zakium",
+      "viewer_count": 6,
+      "game_name": "Enshrouded",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
+      "started_at": "2026-12-06T12:00:47Z"
     },
     "gegtropcool": {
       "title": "🧙⚔️Elden ring du matin - On boit de la chouffe en parlant du seigneur des anneaux et star wars avec @dahkrab et @maanette",
-      "viewer_count": 5,
+      "viewer_count": 6,
       "game_name": "ELDEN RING",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
       "started_at": "2026-12-06T09:27:48Z"
     },
-    "kaililou": {
-      "title": "[Enshrouded, Jour 15] Les plateaux nomades avec lez zaffreux @cortacouette, @smoltom et @zakium",
+    "zakium": {
+      "title": "[enshroud] j'essaie de passer l'entretient d'embauche de @Kaililou pour rejoindre l'aventure 😬 avec @smoltom & @cortacouette (!discord !rs)",
       "viewer_count": 5,
       "game_name": "Enshrouded",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
-      "started_at": "2026-12-06T12:00:47Z"
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
+      "started_at": "2026-12-06T11:59:55Z"
     }
   }
 }
