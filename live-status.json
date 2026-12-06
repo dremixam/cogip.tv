@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-06T16:05:21Z",
+  "updated_at": "2026-12-06T16:10:27Z",
   "live": [
     "kaililou",
-    "zakium",
-    "daxxime"
+    "zakium"
   ],
   "streams": {
     "kaililou": {
       "title": "[Enshrouded, Jour 15] Les plateaux nomades avec lez zaffreux @cortacouette, @smoltom et @zakium",
-      "viewer_count": 24,
+      "viewer_count": 26,
       "game_name": "Enshrouded",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
       "started_at": "2026-12-06T12:00:47Z"
@@ -19,13 +18,6 @@
       "game_name": "Enshrouded",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
       "started_at": "2026-12-06T11:59:55Z"
-    },
-    "daxxime": {
-      "title": "JDR : 1001 CAMPAGNES - Le Réveil de la Reine : Session 10  | !1001 !discord !kofi",
-      "viewer_count": 3,
-      "game_name": "Dungeons & Dragons",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_daxxime-640x360.jpg",
-      "started_at": "2026-12-06T13:08:18Z"
     }
   }
 }
