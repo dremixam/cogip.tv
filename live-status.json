@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-07T13:01:03Z",
+  "updated_at": "2026-12-07T13:05:25Z",
   "live": [
-    "zakium",
-    "kaililou"
+    "kaililou",
+    "zakium"
   ],
   "streams": {
-    "zakium": {
-      "title": "[enshrouded] on \"chill\" sur de la \"slowrun\" :p avec @kaililou, @smoltom & @cortacouette 💜 (!discord !rs)",
-      "viewer_count": 17,
-      "game_name": "Enshrouded",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
-      "started_at": "2026-12-07T12:13:21Z"
-    },
     "kaililou": {
       "title": "[Enshrouded, Jour 16] RELAXATION avec lez zaffreux @cortacouette, @smoltom et @zakium",
-      "viewer_count": 15,
+      "viewer_count": 17,
       "game_name": "Enshrouded",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
       "started_at": "2026-12-07T12:00:45Z"
+    },
+    "zakium": {
+      "title": "[enshrouded] on \"chill\" sur de la \"slowrun\" :p avec @kaililou, @smoltom & @cortacouette 💜 (!discord !rs)",
+      "viewer_count": 16,
+      "game_name": "Enshrouded",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
+      "started_at": "2026-12-07T12:13:21Z"
     }
   }
 }
