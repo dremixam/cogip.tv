@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-07T17:01:05Z",
+  "updated_at": "2026-12-07T17:05:30Z",
   "live": [
     "kaililou",
     "zakium",
-    "dremixam"
+    "dremixam",
+    "fairuven"
   ],
   "streams": {
     "kaililou": {
@@ -15,17 +16,24 @@
     },
     "zakium": {
       "title": "[enshrouded] on \"chill\" sur de la \"slowrun\" :p avec @kaililou, @smoltom & @cortacouette 💜 (!discord !rs)",
-      "viewer_count": 14,
+      "viewer_count": 15,
       "game_name": "Enshrouded",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
       "started_at": "2026-12-07T12:13:21Z"
     },
     "dremixam": {
       "title": "👨‍🦲 HITMAN petite pause de GTA pour assassiner Lenny Kravitz ✊ soutien à Michel Rocard - !prime !kofi !clip !ecola",
-      "viewer_count": 11,
+      "viewer_count": 15,
       "game_name": "Just Chatting",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
       "started_at": "2026-12-07T16:49:56Z"
+    },
+    "fairuven": {
+      "title": "Team Falafel ou Master Poulet?   !sr ////   !gaza",
+      "viewer_count": 0,
+      "game_name": "Just Chatting",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fairuven-640x360.jpg",
+      "started_at": "2026-12-07T17:00:59Z"
     }
   }
 }
