@@ -1,23 +1,15 @@
 {
-  "updated_at": "2026-12-08T18:10:34Z",
+  "updated_at": "2026-12-08T18:15:32Z",
   "live": [
-    "dremixam",
-    "gegtropcool"
+    "dremixam"
   ],
   "streams": {
     "dremixam": {
       "title": "🌴 GTA6 plus de 100 heures de jeu, toujours chapitre 3 on traîne tranquille. mode SLOW RUN. TW: femme/wokisme - !prime !kofi !clip !ecola",
-      "viewer_count": 24,
+      "viewer_count": 25,
       "game_name": "Grand Theft Auto VI",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
       "started_at": "2026-12-08T16:49:57Z"
-    },
-    "gegtropcool": {
-      "title": "🦇⚰️🩸Castlevania dans le bon / tw j'ai bien pris mon café du matin mais pas celui de l'apres midi",
-      "viewer_count": 4,
-      "game_name": "Castlevania: Belmont's Curse",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
-      "started_at": "2026-12-08T15:15:12Z"
     }
   }
 }
