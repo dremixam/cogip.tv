@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-12-09T19:01:04Z",
+  "updated_at": "2026-12-09T19:05:23Z",
   "live": [
     "meonstera",
-    "gegtropcool",
-    "fairuven"
+    "fairuven",
+    "gegtropcool"
   ],
   "streams": {
     "meonstera": {
       "title": "【 Douxcembre J-6 】GOOD SOUP • !douxcembre !discord !rs",
-      "viewer_count": 20,
+      "viewer_count": 19,
       "game_name": "Road to Empress I",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_meonstera-640x360.jpg",
       "started_at": "2026-12-09T14:08:39Z"
     },
-    "gegtropcool": {
-      "title": "Soirée friendslop avec @Bubuchenbois et @Jimauve / J'ai une terrible nouvelle à vous annoncer",
-      "viewer_count": 7,
-      "game_name": "Just Chatting",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
-      "started_at": "2026-12-09T18:47:12Z"
-    },
     "fairuven": {
       "title": "Arc Chouffin, on continue avec le Papillon...  !sr ////   !gaza",
-      "viewer_count": 4,
+      "viewer_count": 3,
       "game_name": "Just Chatting",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fairuven-640x360.jpg",
       "started_at": "2026-12-09T17:39:31Z"
+    },
+    "gegtropcool": {
+      "title": "Soirée friendslop avec @Bubuchenbois et @Jimauve / J'ai une terrible nouvelle à vous annoncer",
+      "viewer_count": 3,
+      "game_name": "Just Chatting",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
+      "started_at": "2026-12-09T18:47:12Z"
     }
   }
 }
