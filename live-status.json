@@ -1,15 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:45:32Z",
-  "live": [
-    "gegtropcool"
-  ],
-  "streams": {
-    "gegtropcool": {
-      "title": "Soirée friendslop avec @Bubuchenbois et @Jimauve / J'ai une terrible nouvelle à vous annoncer | TW : meurtre",
-      "viewer_count": 14,
-      "game_name": "PEAK",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
-      "started_at": "2026-12-09T18:47:12Z"
-    }
-  }
+  "updated_at": "2026-12-09T21:50:33Z",
+  "live": [],
+  "streams": {}
 }
