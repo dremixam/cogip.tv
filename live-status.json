@@ -1,28 +1,20 @@
 {
-  "updated_at": "2026-12-09T18:20:30Z",
+  "updated_at": "2026-12-09T18:25:23Z",
   "live": [
-    "zakium",
     "meonstera",
     "fairuven"
   ],
   "streams": {
-    "zakium": {
-      "title": "[Esoteric Ebb] découverte de ma cléricalitude profonde (!discord !rs)",
-      "viewer_count": 22,
-      "game_name": "Esoteric Ebb",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
-      "started_at": "2026-12-09T13:08:04Z"
-    },
     "meonstera": {
       "title": "【 Douxcembre J-6 】GOOD SOUP • !douxcembre !discord !rs",
-      "viewer_count": 13,
+      "viewer_count": 14,
       "game_name": "Road to Empress I",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_meonstera-640x360.jpg",
       "started_at": "2026-12-09T14:08:39Z"
     },
     "fairuven": {
       "title": "Arc Chouffin, on continue avec le Papillon...  !sr ////   !gaza",
-      "viewer_count": 4,
+      "viewer_count": 5,
       "game_name": "Just Chatting",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fairuven-640x360.jpg",
       "started_at": "2026-12-09T17:39:31Z"
