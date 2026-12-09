@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:15:32Z",
+  "updated_at": "2026-12-09T14:20:38Z",
   "live": [
     "jimauve",
     "kaililou",
@@ -9,21 +9,21 @@
   "streams": {
     "jimauve": {
       "title": "[GODOT] Test De l'équilibrage Donjon Baston, ensuite ptet du dev, ptet de la 3D | !kofi !rs",
-      "viewer_count": 18,
+      "viewer_count": 19,
       "game_name": "Just Chatting",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimauve-640x360.jpg",
       "started_at": "2026-12-09T12:50:30Z"
     },
     "kaililou": {
       "title": "[Jour 7, NO SPOIL PLS] Peut être l'acte 2 ? Ou alors une nouvelle zone cachée derrière une armoire on sait pas",
-      "viewer_count": 14,
+      "viewer_count": 15,
       "game_name": "Baldur's Gate 3",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
       "started_at": "2026-12-09T12:00:18Z"
     },
     "zakium": {
       "title": "[Esoteric Ebb] découverte de ma cléricalitude profonde (!discord !rs)",
-      "viewer_count": 7,
+      "viewer_count": 6,
       "game_name": "Esoteric Ebb",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
       "started_at": "2026-12-09T13:08:04Z"
