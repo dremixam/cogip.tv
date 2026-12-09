@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-09T13:00:59Z",
+  "updated_at": "2026-12-09T13:05:29Z",
   "live": [
-    "kaililou",
-    "jimauve"
+    "jimauve",
+    "kaililou"
   ],
   "streams": {
-    "kaililou": {
-      "title": "[Jour 7, NO SPOIL PLS] Peut être l'acte 2 ? Ou alors une nouvelle zone cachée derrière une armoire on sait pas",
-      "viewer_count": 14,
-      "game_name": "Baldur's Gate 3",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
-      "started_at": "2026-12-09T12:00:18Z"
-    },
     "jimauve": {
       "title": "[GODOT] Test De l'équilibrage Donjon Baston, ensuite ptet du dev, ptet de la 3D | !kofi !rs",
-      "viewer_count": 10,
+      "viewer_count": 13,
       "game_name": "Just Chatting",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimauve-640x360.jpg",
       "started_at": "2026-12-09T12:50:30Z"
+    },
+    "kaililou": {
+      "title": "[Jour 7, NO SPOIL PLS] Peut être l'acte 2 ? Ou alors une nouvelle zone cachée derrière une armoire on sait pas",
+      "viewer_count": 12,
+      "game_name": "Baldur's Gate 3",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
+      "started_at": "2026-12-09T12:00:18Z"
     }
   }
 }
