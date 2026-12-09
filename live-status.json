@@ -1,13 +1,14 @@
 {
-  "updated_at": "2026-12-09T13:05:29Z",
+  "updated_at": "2026-12-09T13:10:37Z",
   "live": [
     "jimauve",
-    "kaililou"
+    "kaililou",
+    "zakium"
   ],
   "streams": {
     "jimauve": {
       "title": "[GODOT] Test De l'équilibrage Donjon Baston, ensuite ptet du dev, ptet de la 3D | !kofi !rs",
-      "viewer_count": 13,
+      "viewer_count": 14,
       "game_name": "Just Chatting",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimauve-640x360.jpg",
       "started_at": "2026-12-09T12:50:30Z"
@@ -18,6 +19,13 @@
       "game_name": "Baldur's Gate 3",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
       "started_at": "2026-12-09T12:00:18Z"
+    },
+    "zakium": {
+      "title": "[Esoteric Ebb] découverte de ma cléricalitude profonde (!discord !rs)",
+      "viewer_count": 1,
+      "game_name": "Just Chatting",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
+      "started_at": "2026-12-09T13:08:04Z"
     }
   }
 }
