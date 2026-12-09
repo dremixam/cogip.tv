@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-09T15:05:28Z",
+  "updated_at": "2026-12-09T15:10:32Z",
   "live": [
     "kaililou",
     "jimauve",
-    "meonstera",
-    "zakium"
+    "zakium",
+    "meonstera"
   ],
   "streams": {
     "kaililou": {
       "title": "[Jour 7, NO SPOIL PLS] Peut être l'acte 2 ? Ou alors une nouvelle zone cachée derrière une armoire on sait pas",
-      "viewer_count": 19,
+      "viewer_count": 18,
       "game_name": "Baldur's Gate 3",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
       "started_at": "2026-12-09T12:00:18Z"
     },
     "jimauve": {
       "title": "[GODOT] On créer une patinoire générique pour les guimauves | !kofi !rs",
-      "viewer_count": 19,
+      "viewer_count": 18,
       "game_name": "Software and Game Development",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimauve-640x360.jpg",
       "started_at": "2026-12-09T12:50:30Z"
     },
-    "meonstera": {
-      "title": "【 Douxcembre J-6 】GOOD SOUP • !douxcembre !discord !rs",
-      "viewer_count": 7,
-      "game_name": "Road to Empress I",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_meonstera-640x360.jpg",
-      "started_at": "2026-12-09T14:08:39Z"
-    },
     "zakium": {
       "title": "[Esoteric Ebb] découverte de ma cléricalitude profonde (!discord !rs)",
-      "viewer_count": 7,
+      "viewer_count": 9,
       "game_name": "Esoteric Ebb",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
       "started_at": "2026-12-09T13:08:04Z"
+    },
+    "meonstera": {
+      "title": "【 Douxcembre J-6 】GOOD SOUP • !douxcembre !discord !rs",
+      "viewer_count": 8,
+      "game_name": "Road to Empress I",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_meonstera-640x360.jpg",
+      "started_at": "2026-12-09T14:08:39Z"
     }
   }
 }
