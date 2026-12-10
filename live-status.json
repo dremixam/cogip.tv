@@ -1,5 +1,15 @@
 {
-  "updated_at": "2026-12-10T11:55:26Z",
-  "live": [],
-  "streams": {}
+  "updated_at": "2026-12-10T12:00:59Z",
+  "live": [
+    "kaililou"
+  ],
+  "streams": {
+    "kaililou": {
+      "title": "[Découverte, Episode 1] Je dois le faire en full discrétion SENS HELP",
+      "viewer_count": 0,
+      "game_name": "Dishonored 2",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
+      "started_at": "2026-12-10T12:00:07Z"
+    }
+  }
 }
