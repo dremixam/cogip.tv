@@ -1,15 +1,5 @@
 {
-  "updated_at": "2026-12-10T23:20:38Z",
-  "live": [
-    "gegtropcool"
-  ],
-  "streams": {
-    "gegtropcool": {
-      "title": "Les goty 2026 🏆🕹️ avec énormément de respects ft. Lansiger, Mog et Reymonce",
-      "viewer_count": 2,
-      "game_name": "Just Chatting",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
-      "started_at": "2026-12-10T23:16:59Z"
-    }
-  }
+  "updated_at": "2026-12-10T23:25:25Z",
+  "live": [],
+  "streams": {}
 }
