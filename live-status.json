@@ -1,17 +1,24 @@
 {
-  "updated_at": "2026-12-13T17:00:58Z",
+  "updated_at": "2026-12-13T17:05:24Z",
   "live": [
     "kaililou",
-    "zakium",
-    "dremixam"
+    "dremixam",
+    "zakium"
   ],
   "streams": {
     "kaililou": {
       "title": "[Enshrouded, Jour 17] L'addiction à la brume avec lez zaffreux @cortacouette, @smoltom et @zakium",
-      "viewer_count": 20,
+      "viewer_count": 19,
       "game_name": "Enshrouded",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
       "started_at": "2026-12-13T11:59:30Z"
+    },
+    "dremixam": {
+      "title": "🌴 GTA6 on attaque enfin le chapitre 4, la vie de riche ! mode SLOW RUN. TW: femme/wokisme - !prime !kofi !clip !ecola",
+      "viewer_count": 13,
+      "game_name": "Just Chatting",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
+      "started_at": "2026-12-13T16:50:04Z"
     },
     "zakium": {
       "title": "[Enshrouded] Ep 3 (pour moi ^^) avec @kaililou, Cortacouette et Smoltom ! à l'aventure compagnons ! (!discord !rs)",
@@ -19,13 +26,6 @@
       "game_name": "Enshrouded",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
       "started_at": "2026-12-13T11:55:36Z"
-    },
-    "dremixam": {
-      "title": "🌴 GTA6 on attaque enfin le chapitre 4, la vie de riche ! mode SLOW RUN. TW: femme/wokisme - !prime !kofi !clip !ecola",
-      "viewer_count": 9,
-      "game_name": "Just Chatting",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
-      "started_at": "2026-12-13T16:50:04Z"
     }
   }
 }
