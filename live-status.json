@@ -1,5 +1,23 @@
 {
-  "updated_at": "2026-12-13T11:55:22Z",
-  "live": [],
-  "streams": {}
+  "updated_at": "2026-12-13T12:00:55Z",
+  "live": [
+    "zakium",
+    "kaililou"
+  ],
+  "streams": {
+    "zakium": {
+      "title": "[Enshrouded] Ep 3 (pour moi ^^) avec @kaililou, Cortacouette et Smoltom ! à l'aventure compagnons ! (!discord !rs)",
+      "viewer_count": 1,
+      "game_name": "Just Chatting",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
+      "started_at": "2026-12-13T11:55:36Z"
+    },
+    "kaililou": {
+      "title": "[Enshrouded, Jour 17] L'addiction à la brume avec lez zaffreux @cortacouette, @smoltom et @zakium",
+      "viewer_count": 0,
+      "game_name": "Enshrouded",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
+      "started_at": "2026-12-13T11:59:30Z"
+    }
+  }
 }
