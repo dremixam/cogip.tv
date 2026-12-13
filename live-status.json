@@ -1,23 +1,15 @@
 {
-  "updated_at": "2026-12-13T17:10:33Z",
+  "updated_at": "2026-12-13T17:15:32Z",
   "live": [
-    "dremixam",
-    "zakium"
+    "dremixam"
   ],
   "streams": {
     "dremixam": {
       "title": "🌴 GTA6 on attaque enfin le chapitre 4, la vie de riche ! mode SLOW RUN. TW: femme/wokisme - !prime !kofi !clip !ecola",
-      "viewer_count": 25,
+      "viewer_count": 23,
       "game_name": "Just Chatting",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
       "started_at": "2026-12-13T16:50:04Z"
-    },
-    "zakium": {
-      "title": "[Enshrouded] Ep 3 (pour moi ^^) avec @kaililou, Cortacouette et Smoltom ! à l'aventure compagnons ! (!discord !rs)",
-      "viewer_count": 13,
-      "game_name": "Enshrouded",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
-      "started_at": "2026-12-13T11:55:36Z"
     }
   }
 }
