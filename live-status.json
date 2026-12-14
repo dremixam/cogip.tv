@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-14T19:45:34Z",
+  "updated_at": "2026-12-14T19:50:35Z",
   "live": [
-    "dremixam"
+    "dremixam",
+    "jimauve"
   ],
   "streams": {
     "dremixam": {
@@ -10,6 +11,13 @@
       "game_name": "HITMAN World of Assassination",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
       "started_at": "2026-12-14T16:49:57Z"
+    },
+    "jimauve": {
+      "title": "Loup est trop nul au jeu, jvous montre du vrai gameplay",
+      "viewer_count": 1,
+      "game_name": "Just Chatting",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimauve-640x360.jpg",
+      "started_at": "2026-12-14T19:45:24Z"
     }
   }
 }
