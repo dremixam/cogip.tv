@@ -1,5 +1,15 @@
 {
-  "updated_at": "2026-12-14T12:00:59Z",
-  "live": [],
-  "streams": {}
+  "updated_at": "2026-12-14T12:05:28Z",
+  "live": [
+    "kaililou"
+  ],
+  "streams": {
+    "kaililou": {
+      "title": "Piapiatage, mots fléchés, clips du mois puis Jam de l'avent d'@infokubarcade",
+      "viewer_count": 1,
+      "game_name": "Just Chatting",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
+      "started_at": "2026-12-14T12:02:11Z"
+    }
+  }
 }
