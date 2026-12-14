@@ -1,15 +1,23 @@
 {
-  "updated_at": "2026-12-14T16:45:33Z",
+  "updated_at": "2026-12-14T16:50:31Z",
   "live": [
-    "kaililou"
+    "kaililou",
+    "dremixam"
   ],
   "streams": {
     "kaililou": {
       "title": "[Chill and piapiaaaa] on farm en parlant, PARCEQUE",
-      "viewer_count": 34,
+      "viewer_count": 44,
       "game_name": "Enshrouded",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
       "started_at": "2026-12-14T12:02:11Z"
+    },
+    "dremixam": {
+      "title": "👨‍🦲 HITMAN petite pause de GTA6, on assassine des bourgeois aujourd'hui ✊ - !prime !kofi !clip !ecola",
+      "viewer_count": 0,
+      "game_name": "Just Chatting",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
+      "started_at": "2026-12-14T16:49:57Z"
     }
   }
 }
