@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-15T16:50:24Z",
+  "updated_at": "2026-12-15T16:55:18Z",
   "live": [
     "kaililou",
     "meonstera",
-    "gegtropcool",
-    "dremixam"
+    "dremixam",
+    "gegtropcool"
   ],
   "streams": {
     "kaililou": {
       "title": "[Découverte, Episode 2] La discrétion c'est tout moi... SNOW VA BIEN <3 Dégustation de Sushi vers 19h30 !",
-      "viewer_count": 17,
+      "viewer_count": 20,
       "game_name": "Dishonored 2",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
       "started_at": "2026-12-15T14:31:23Z"
@@ -21,19 +21,19 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_meonstera-640x360.jpg",
       "started_at": "2026-12-15T15:14:36Z"
     },
-    "gegtropcool": {
-      "title": "⚰️🦇Castlevania Belmont's Curse - Bonne année 2007",
-      "viewer_count": 6,
-      "game_name": "Castlevania: Belmont's Curse",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
-      "started_at": "2026-12-15T15:03:45Z"
-    },
     "dremixam": {
-      "title": "🌴 GTA6 toujours chapitre 4, on explore la vie de riche tranquille. mode SLOW RUN. TW: femme/wokisme",
-      "viewer_count": 0,
+      "title": "🌴 GTA6 toujours chapitre 4, on explore la vie de riche tranquille. mode SLOW RUN. TW: femme/wokisme - !prime !kofi !clip !ecola",
+      "viewer_count": 6,
       "game_name": "Just Chatting",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
       "started_at": "2026-12-15T16:49:58Z"
+    },
+    "gegtropcool": {
+      "title": "⚰️🦇Castlevania Belmont's Curse - Bonne année 2007",
+      "viewer_count": 5,
+      "game_name": "Castlevania: Belmont's Curse",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
+      "started_at": "2026-12-15T15:03:45Z"
     }
   }
 }
