@@ -1,23 +1,15 @@
 {
-  "updated_at": "2026-12-15T19:35:20Z",
+  "updated_at": "2026-12-15T19:40:24Z",
   "live": [
-    "dremixam",
-    "kaililou"
+    "dremixam"
   ],
   "streams": {
     "dremixam": {
       "title": "🌴 GTA6 toujours chapitre 4, on explore la vie de riche tranquille. mode SLOW RUN. TW: femme/wokisme - !prime !kofi !clip !ecola",
-      "viewer_count": 21,
+      "viewer_count": 20,
       "game_name": "Grand Theft Auto VI",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
       "started_at": "2026-12-15T16:49:58Z"
-    },
-    "kaililou": {
-      "title": "[TW émétophobie ou gros beurk] Donation goal, dégustation de Sushi (JE NAIME PAS LE POISSON)",
-      "viewer_count": 20,
-      "game_name": "Just Chatting",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
-      "started_at": "2026-12-15T14:31:23Z"
     }
   }
 }
