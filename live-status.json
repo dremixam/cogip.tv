@@ -1,15 +1,5 @@
 {
-  "updated_at": "2026-12-16T22:55:19Z",
-  "live": [
-    "jimauve"
-  ],
-  "streams": {
-    "jimauve": {
-      "title": "J'arrête DEADLOCK QUAND JE VEUX ! avek les copaines @tiluh @zakium @moutah (oui bon y s'est rename mais c'est moutah) @meonstera | !kofi !rs",
-      "viewer_count": 16,
-      "game_name": "Just Chatting",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimauve-640x360.jpg",
-      "started_at": "2026-12-16T19:54:07Z"
-    }
-  }
+  "updated_at": "2026-12-16T23:00:42Z",
+  "live": [],
+  "streams": {}
 }
