@@ -1,20 +1,12 @@
 {
-  "updated_at": "2026-12-16T17:40:23Z",
+  "updated_at": "2026-12-16T17:45:24Z",
   "live": [
-    "meonstera",
     "fairuven"
   ],
   "streams": {
-    "meonstera": {
-      "title": "【 Douxcembre J-10 】Wallace & Gromit le chien capable (ep 2)  • !douxcembre !discord !rs",
-      "viewer_count": 22,
-      "game_name": "Wallace & Gromit's Grand Adventures",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_meonstera-640x360.jpg",
-      "started_at": "2026-12-16T14:01:32Z"
-    },
     "fairuven": {
       "title": "Blender et PEO2  !sr ////   !gaza",
-      "viewer_count": 9,
+      "viewer_count": 24,
       "game_name": "Art",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fairuven-640x360.jpg",
       "started_at": "2026-12-16T16:40:55Z"
