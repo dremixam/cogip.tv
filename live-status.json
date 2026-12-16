@@ -1,5 +1,15 @@
 {
-  "updated_at": "2026-12-16T19:50:23Z",
-  "live": [],
-  "streams": {}
+  "updated_at": "2026-12-16T19:55:21Z",
+  "live": [
+    "jimauve"
+  ],
+  "streams": {
+    "jimauve": {
+      "title": "J'arrête DEADLOCK QUAND JE VEUX ! | !kofi !rs",
+      "viewer_count": 3,
+      "game_name": "Deadlock",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimauve-640x360.jpg",
+      "started_at": "2026-12-16T19:54:07Z"
+    }
+  }
 }
