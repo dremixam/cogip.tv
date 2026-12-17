@@ -1,15 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:35:17Z",
-  "live": [
-    "gegtropcool"
-  ],
-  "streams": {
-    "gegtropcool": {
-      "title": "UNE EXCLUSIVIT2 avec @jimauve",
-      "viewer_count": 11,
-      "game_name": "Just Chatting",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
-      "started_at": "2026-12-17T19:09:58Z"
-    }
-  }
+  "updated_at": "2026-12-17T21:40:43Z",
+  "live": [],
+  "streams": {}
 }
