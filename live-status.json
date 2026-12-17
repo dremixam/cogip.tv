@@ -1,5 +1,15 @@
 {
-  "updated_at": "2026-12-17T19:05:34Z",
-  "live": [],
-  "streams": {}
+  "updated_at": "2026-12-17T19:10:24Z",
+  "live": [
+    "gegtropcool"
+  ],
+  "streams": {
+    "gegtropcool": {
+      "title": "🧗🫸🫷PEAK avec @bubuchenbois et @jimauve",
+      "viewer_count": 0,
+      "game_name": "Just Chatting",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
+      "started_at": "2026-12-17T19:09:58Z"
+    }
+  }
 }
