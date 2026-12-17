@@ -1,15 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:45:24Z",
-  "live": [
-    "gegtropcool"
-  ],
-  "streams": {
-    "gegtropcool": {
-      "title": "⚰️🦇Castlevania Belmont's Curse - Café du matin tout ça",
-      "viewer_count": 7,
-      "game_name": "Castlevania: Belmont's Curse",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
-      "started_at": "2026-12-17T09:19:51Z"
-    }
-  }
+  "updated_at": "2026-12-17T11:50:28Z",
+  "live": [],
+  "streams": {}
 }
