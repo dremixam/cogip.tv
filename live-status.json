@@ -1,15 +1,23 @@
 {
-  "updated_at": "2026-12-19T20:35:21Z",
+  "updated_at": "2026-12-19T20:40:37Z",
   "live": [
-    "dremixam"
+    "dremixam",
+    "fairuven"
   ],
   "streams": {
     "dremixam": {
       "title": "🌴 GTA6 chapitre 4, un peu d'histoire & beaucoup d'à-côtés mode SLOW RUN. TW: femme/wokisme - !prime !kofi !clip !ecola",
-      "viewer_count": 25,
+      "viewer_count": 24,
       "game_name": "Grand Theft Auto VI",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
       "started_at": "2026-12-19T16:49:55Z"
+    },
+    "fairuven": {
+      "title": "Live chill POE 2  !sr ////   !gaza",
+      "viewer_count": 4,
+      "game_name": "Path of Exile 2",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fairuven-640x360.jpg",
+      "started_at": "2026-12-19T20:35:27Z"
     }
   }
 }
