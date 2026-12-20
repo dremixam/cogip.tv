@@ -1,29 +1,21 @@
 {
-  "updated_at": "2026-12-20T17:05:23Z",
+  "updated_at": "2026-12-20T17:10:26Z",
   "live": [
     "kaililou",
-    "zakium",
     "dremixam"
   ],
   "streams": {
     "kaililou": {
       "title": "[Enshrouded, Jour 18] Bogare et aventure avec @cortacouette, @smoltom et @zakium",
-      "viewer_count": 20,
+      "viewer_count": 22,
       "game_name": "Enshrouded",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
       "started_at": "2026-12-20T12:00:28Z"
     },
-    "zakium": {
-      "title": "[enshredoud] la brume c'est bon pour la santé ! avec @Smoltom, @Cortacouette et @Kaililou (!discord !rs)",
-      "viewer_count": 14,
-      "game_name": "Enshrouded",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
-      "started_at": "2026-12-20T12:02:35Z"
-    },
     "dremixam": {
       "title": "🌴 GTA6 chapitre 4, aujourd'hui on devient crypto bro pour devenir riche (ou pas). mode SLOW RUN. TW: femme/wokisme - !prime !kofi !clip !eco",
-      "viewer_count": 11,
-      "game_name": "Just Chatting",
+      "viewer_count": 13,
+      "game_name": "Grand Theft Auto VI",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
       "started_at": "2026-12-20T16:50:19Z"
     }
