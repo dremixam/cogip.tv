@@ -1,15 +1,31 @@
 {
-  "updated_at": "2026-12-20T12:00:38Z",
+  "updated_at": "2026-12-20T12:05:20Z",
   "live": [
-    "gegtropcool"
+    "gegtropcool",
+    "kaililou",
+    "zakium"
   ],
   "streams": {
     "gegtropcool": {
       "title": "⚔️🧙Elden ring du matin avec @maanette et @dahkrab - On essaie de passer un mauvais moment défis 700% impossible / TW: ᔑᕮᑎᑐ ᑐᑌᑎᕮᔑ",
-      "viewer_count": 11,
+      "viewer_count": 9,
       "game_name": "ELDEN RING",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gegtropcool-640x360.jpg",
       "started_at": "2026-12-20T09:52:57Z"
+    },
+    "kaililou": {
+      "title": "[Enshrouded, Jour 18] Bogare et aventure avec @cortacouette, @smoltom et @zakium",
+      "viewer_count": 4,
+      "game_name": "Enshrouded",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaililou-640x360.jpg",
+      "started_at": "2026-12-20T12:00:28Z"
+    },
+    "zakium": {
+      "title": "[enshredoud] la brume c'est bon pour la santé ! avec Smoltom, Cortacouette et @Kaililou (!discord !rs)",
+      "viewer_count": 2,
+      "game_name": "Just Chatting",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakium-640x360.jpg",
+      "started_at": "2026-12-20T12:02:35Z"
     }
   }
 }
