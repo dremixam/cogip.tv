@@ -1,5 +1,15 @@
 {
-  "updated_at": "2026-12-24T16:45:26Z",
-  "live": [],
-  "streams": {}
+  "updated_at": "2026-12-24T16:50:30Z",
+  "live": [
+    "dremixam"
+  ],
+  "streams": {
+    "dremixam": {
+      "title": "🎄 STREAM DE NOËL on joue avec vous aujourd'hui ! moon sweepers & plein d'autres trucs - !prime !kofi !clip !ecola",
+      "viewer_count": 0,
+      "game_name": "Just Chatting",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
+      "started_at": "2026-12-24T16:49:42Z"
+    }
+  }
 }
