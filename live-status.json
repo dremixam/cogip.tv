@@ -1,15 +1,23 @@
 {
-  "updated_at": "2026-12-26T16:45:23Z",
+  "updated_at": "2026-12-26T16:50:24Z",
   "live": [
-    "notchthewolf"
+    "notchthewolf",
+    "dremixam"
   ],
   "streams": {
     "notchthewolf": {
       "title": "je m'appelle comment déjà ?",
-      "viewer_count": 12,
+      "viewer_count": 13,
       "game_name": "Just Chatting",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_notchthewolf-640x360.jpg",
       "started_at": "2026-12-26T15:57:38Z"
+    },
+    "dremixam": {
+      "title": "🏛️ TWO POINT MUSEUM découverte tranquille, on va gérer des expos & probablement tout faire cramer",
+      "viewer_count": 0,
+      "game_name": "Just Chatting",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dremixam-640x360.jpg",
+      "started_at": "2026-12-26T16:49:57Z"
     }
   }
 }
